@@ -29,8 +29,10 @@ npm run dev
 ```
 Buka `http://localhost:5173` di browser.
 
-## Akun Login Pengujian (Password: `ForkaTrack2026!`)
-- **Kepala Departemen Ventura**: `luthfi.ventura@himaforka.upj.ac.id` (atau NIM `2025071011`)
-- **Kepala Departemen Ristek**: `reza.ristek@himaforka.upj.ac.id` (atau NIM `2025071020`)
-- **BPH (Ketua HIMAFORKA)**: `raihan.bph@himaforka.upj.ac.id` (atau NIM `2025071025`)
-- **Koordinator Mahasiswa**: `korma.if@upj.ac.id` (atau NIM `1990010101`)
+## Akun Demo
+- **Kepala Departemen Ventura**: `luthfi.ventura@himaforka.upj.ac.id` (NIM `2025071011`)
+- **Kepala Departemen Prestasi**: `reza.depresi@himaforka.upj.ac.id` (NIM `2025071020`)
+- **BPH (Ketua HIMAFORKA)**: `raihan.bph@himaforka.upj.ac.id` (NIM `2025071025`)
+- **Koordinator Mahasiswa**: `korma.if@upj.ac.id` (NIM `1990010101`)
+
+Password tidak dicantumkan di repositori. Hubungi tim untuk akses demo.
