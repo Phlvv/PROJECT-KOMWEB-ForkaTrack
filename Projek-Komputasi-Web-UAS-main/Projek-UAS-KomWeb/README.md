@@ -36,3 +36,7 @@ Buka `http://localhost:5173` di browser.
 - **Koordinator Mahasiswa**: `korma.if@upj.ac.id` (NIM `1990010101`)
 
 Password tidak dicantumkan di repositori. Hubungi tim untuk akses demo.
+
+## Aplikasi Online
+- Frontend: https://forkatrack.vercel.app
+- Backend API: https://forkatrack-api.vercel.app/api
